@@ -1,10 +1,10 @@
-# Disclaimer: This is an unofficial record of what I've learned about the VRChat OSC and its parameters.
-# WIP
+# Disclaimer: This is an unofficial record of what I've learned about the VRChat OSC and its parameters. WIP
+
 
 ***
 
 
-### All testing was done with python-osc so your results may vary across other osc platforms
+All testing was done with python-osc so your results may vary across other osc platforms
 
 ## Setable Parameters (Parameters that can be **set** from another program or app)
  - Official Parameters (Sources: [osc-as-input-controller](https://docs.vrchat.com/docs/osc-as-input-controller), [osc-trackers](https://docs.vrchat.com/docs/osc-trackers), [osc-eye-tracking](https://docs.vrchat.com/docs/osc-eye-tracking))
