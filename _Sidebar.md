@@ -1,5 +1,8 @@
 <details>
-<summary>How do I dropdown?</summary>
+<summary>Unnoficial OSC Docs</summary>
 <br>
-This is how you dropdown.
+ - [Settable Parameters](https://github.com/Lioncat6/OSC-Chat-Tools/wiki/Unofficial-OSC-Documentation#setable-parameters)
+   - [Official Parameters](https://github.com/Lioncat6/OSC-Chat-Tools/wiki/Unofficial-OSC-Documentation#official-parameters)
+   - [Unofficial Parameters](https://github.com/Lioncat6/OSC-Chat-Tools/wiki/Unofficial-OSC-Documentation#unofficial-settable-parameters)
+ - [Readable Parameters](https://github.com/Lioncat6/OSC-Chat-Tools/wiki/Unofficial-OSC-Documentation#readable-parameters)
 </details>
