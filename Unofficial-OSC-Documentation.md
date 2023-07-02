@@ -84,7 +84,7 @@ Community-made parameters that only work on supporting avatars. Suggest your own
 |   /avatar/parameters/HRPercent   |                                           Range of HR between the MinHR and MaxHR config value                                           |                                Float                               |                          ...                         |                                                                                                                                                                             |
 | /avatar/parameters/FullHRPercent |                                Range of HR between the MinHR and MaxHR config value on a scale of -1 to 1                                |                                Float                               |                        -1 to 1                       |                                                                                                                                                                             |
 |       /avatar/parameters/HR      |                                   HRtoVRChat_OSC - Returns the raw HR, ranged from 0 - 255. (required)                                   |                                 int                                |                       0 to 255                       |                                                                                                                                                                            |
-#### isHRBeat Code Demo:
+**isHRBeat** Code Demo
 ```
 while True:
     client.send_message("/avatar/parameters/isHRBeat", True)
