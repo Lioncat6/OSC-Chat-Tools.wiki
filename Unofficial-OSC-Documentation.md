@@ -80,10 +80,22 @@ Community-made parameters that only work on supporting avatars. Suggest your own
 |   /avatar/parameters/hundredsHR  |                                         Hundreds spot in the Heart Rate reading; 12**3** (legacy)                                        |                                 int                                |                        0 to 9                        |                                                                                                                                                                             |
 | /avatar/parameters/isHRConnected |                                          Returns whether the device's connection is valid or not                                         |                                bool                                |                     [True, False]                    |                                                                                                                                                                             |
 |   /avatar/parameters/isHRActive  |                                              Returns whether the connection is valid or not                                              |                                bool                                |                     [True, False]                    |                                                                                                                                                                             |
-|    /avatar/parameters/isHRBeat   |                                                  Estimation on when the heart is beating                                                 |                                bool                                |                     [True, False]                    |                                                                                                                                                                             |
+|    /avatar/parameters/isHRBeat   |                                                  Estimation on when the heart is beating                                                 |                                bool                                |                     [True, False]                    |             _Code demo for this included below_                                                                                                                                                           |
 |   /avatar/parameters/HRPercent   |                                           Range of HR between the MinHR and MaxHR config value                                           |                                Float                               |                          ...                         |                                                                                                                                                                             |
 | /avatar/parameters/FullHRPercent |                                Range of HR between the MinHR and MaxHR config value on a scale of -1 to 1                                |                                Float                               |                        -1 to 1                       |                                                                                                                                                                             |
-|       /avatar/parameters/HR      |                                   HRtoVRChat_OSC - Returns the raw HR, ranged from 0 - 255. (required)                                   |                                 int                                |                       0 to 255                       |                                                                                                                                                                             |
-
+|       /avatar/parameters/HR      |                                   HRtoVRChat_OSC - Returns the raw HR, ranged from 0 - 255. (required)                                   |                                 int                                |                       0 to 255                       |                                                                                                                                                                            |
+**isHRBeat** Code Demo:
+```
+while True:
+    client.send_message("/avatar/parameters/isHRBeat", True)
+    time.sleep(.1)
+    client.send_message("/avatar/parameters/isHRBeat", False)
+    if int(heartRate) <= 0: # Prevents Divide by zero error
+        heartRate = 1
+    if 60/int(heartRate) > 5: # prevents being stuck on a beat if the heartrate value is too low
+        time.sleep(1)
+    else:
+        time.sleep(60/int(heartRate))
+```
 ## Readable Parameters:
 Can be read.
