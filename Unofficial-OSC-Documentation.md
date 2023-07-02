@@ -6,9 +6,9 @@ The goal of this page is to include **every** avatar parameter out there
 
 All testing was done with python-osc so your results may vary across other osc platforms
 
-# Setable Parameters:
+# Setable Parameters
 (Parameters that can be **set** from another program or app)
-## Official Parameters:
+## Official Parameters
 (Sources: [osc-as-input-controller](https://docs.vrchat.com/docs/osc-as-input-controller), [osc-trackers](https://docs.vrchat.com/docs/osc-trackers), [osc-eye-tracking](https://docs.vrchat.com/docs/osc-eye-tracking))
 
 |        **Parameter Path**        |                                                                                     **Parameter Description**<br>*modified from the official wiki <br>1.0 indicates a Float value while 1 on its own is synonymous with True                                                                                    | **Parameter Data Type**<br>*guess due to non-functioning parameter | **Range**<br>*guess due to non-functioning parameter | **Notes**<br>Float values: Make sure to send the value as a Float or the game occasionally interprets it as a bool<br>Boolean values: You can also send 1 or 0 respectively |
@@ -69,7 +69,7 @@ All testing was done with python-osc so your results may vary across other osc p
 |    /tracking/eye/CenterVecFull   |                                                                                                                                  https://docs.vrchat.com/docs/osc-eye-tracking                                                                                                                                  |                        [Float, Float, Float]                       |                          ...                         |                                                                                                                                                                             |
 |  /tracking/eye/LeftRightPitchYaw |                                                                                                                                  https://docs.vrchat.com/docs/osc-eye-tracking                                                                                                                                  |                    [Float, Float, Float, Float]                    |                          ...                         |                                                                                                                                                                             |
 |    /tracking/eye/LeftRightVec    |                                                                                                                                  https://docs.vrchat.com/docs/osc-eye-tracking                                                                                                                                  |              [Float, Float, Float,Float, Float, Float]             |                          ...                         |                                                                                                                                                                             |
-## Unofficial Settable Parameters:
+## Unofficial Settable Parameters
 Community-made parameters that only work on supporting avatars. Suggest your own parameters in the issues tab. THIS IS VERY WIP
 ### [HRtoVRChat_OSC](https://github.com/200Tigersbloxed/HRtoVRChat_OSC)
 
@@ -97,5 +97,5 @@ while True:
     else:
         time.sleep(60/int(heartRate))
 ```
-## Readable Parameters:
+## Readable Parameters
 Can be read.
