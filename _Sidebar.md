@@ -1,3 +1,4 @@
+#Table of Contents
 <details>
 <summary>Unofficial OSC Docs</summary>
 <br>
