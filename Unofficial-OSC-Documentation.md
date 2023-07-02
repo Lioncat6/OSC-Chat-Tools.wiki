@@ -1,4 +1,4 @@
-## Disclaimer: This is an unofficial record of what I've learned about the VRChat OSC and its parameters. WIP
+**Disclaimer**: This is an unofficial record of what I've learned about the VRChat OSC and its parameters. WIP
 The goal of this page is to include **every** avatar parameter out there
 
 ***
