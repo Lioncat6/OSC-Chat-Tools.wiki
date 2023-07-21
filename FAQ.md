@@ -8,7 +8,7 @@
   - Try restarting your device to reset the Windows' services (Actually press **Restart**. Do not shut it down and turn it back on)
   - https://github.com/Lioncat6/OSC-Chat-Tools/issues if the problem exists
 
-- ### The song info displays `Can't get <variable>`
+- ### The song info displays `Can't get Song Title` or something similar
   - Make sure you have at least one application that can play audio open (Spotify, web browser, etc)
 
 - ### When using other OSC programs while OCT is running, it causes an error
