@@ -1,7 +1,7 @@
 # Frequently Asked Questions
 
 - ### "Timed out for x seconds"
-  - Following a recent vrc update, its harder to send messages on a set interval (I'm working on this) but it seems 5+ seconds of delay seems to work a little better
+  - Following a recent vrc update, its harder to send messages on a set interval (I'm working on this) but it seems **5+ seconds of delay** seems to work a little better (edited in **behavior/misc**)
 
 - ### Why is nothing showing up in the chatbox?
   - Make sure the 'Run?' checkbox is selected at the bottom of the screen
