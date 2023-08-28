@@ -1,5 +1,6 @@
 ##  If you are seeing this that means that OSC-Chat-Tools has crashed and redirected you here 
 ### What you should do next:
+* Re-open the program 
 * Check the [FAQ](https://github.com/Lioncat6/OSC-Chat-Tools/wiki/FAQ). While it's unlikely this will solve anything, it's worth a try.
 * Try restarting your device
 * Try installing or re-installing the [latest release](https://github.com/Lioncat6/OSC-Chat-Tools/releases/latest)
