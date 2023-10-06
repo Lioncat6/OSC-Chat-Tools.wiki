@@ -1,1 +1,0 @@
-# Please enter your copied token into the **Behavior** tab of the app
