@@ -7,7 +7,8 @@
   - Make sure the 'Run?' checkbox is selected at the bottom of the screen
   - Make sure you have at least one of the top or bottom half configuration options selected in the layout editor
 
-- ### I'm getting a `Media Manager` Error
+- ### I'm getting a `Media Manager Error
+  - Use the Spotify API instead 
   - Try restarting your device to reset the Windows' services (Actually press **Restart**. Do not shut it down and turn it back on)
   - https://github.com/Lioncat6/OSC-Chat-Tools/issues if the problem exists
 
