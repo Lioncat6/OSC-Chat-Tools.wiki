@@ -17,7 +17,7 @@
 ### Step Four
  - Select `Settings`
 ![image](https://github.com/Lioncat6/OSC-Chat-Tools/assets/95449321/1f9a8c0b-85cb-4b33-a50e-c908638e295d)
- - The copy the `Client ID` of your App 
+ - Then copy the `Client ID` of your App 
 ![image](https://github.com/Lioncat6/OSC-Chat-Tools/assets/95449321/bec409de-ae4e-47a0-83ae-48e700a6f34f)
 
 ### Step Five
