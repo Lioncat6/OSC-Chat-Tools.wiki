@@ -21,3 +21,6 @@
   - If you are using some versions of VRCFaceTracking, make sure to kill it from task manager after changing its port settings and restart both programs
  - ### Checking a checkbox or typing in an input box doesn't seem to do anything
    - Make sure you press `Apply` to save your changes 
+
+- ### Spotify Authorization Failed: `User is not registered in developer dashboard`
+   - https://github.com/Lioncat6/OSC-Chat-Tools/wiki/Spotify-Client-ID
