@@ -22,6 +22,7 @@
 
 ### Step Five
  - Paste the client ID under `🤖Behavior` → `🎵Song` → `Spoitify Settings` → `Spotify Client ID`
+ - ## **Then select Apply!**
 
 ![image](https://github.com/Lioncat6/OSC-Chat-Tools/assets/95449321/515a8618-80e3-435e-a159-45748e5a343a)
 
