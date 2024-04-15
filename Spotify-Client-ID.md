@@ -2,7 +2,7 @@
 
 ### Step One
  - Head over to https://developer.spotify.com/dashboard
- - Log in (if necessary)
+ - Log in (if necessary) **This needs to be the same account you intend on using with OCT!**
  - If you had to log in, you will need to click on your profile icon in the top right, then select `dashboard`
 
 ### Step Two
