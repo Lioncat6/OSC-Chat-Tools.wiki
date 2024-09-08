@@ -30,3 +30,6 @@ Back in OSC Chat Tools, select the `Manual Code Entry` button, then paste in the
 Press enter when done.
 
 ![image](https://github.com/user-attachments/assets/20f014e7-7a17-444a-97db-dab1f9e57186)
+
+## Step Six:
+You may have to relaunch the program after this or if it doesn't work the first time, try again!
