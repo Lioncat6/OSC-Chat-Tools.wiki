@@ -24,3 +24,6 @@
 
 - ### Spotify Authorization Failed: `User is not registered in developer dashboard`
    - https://github.com/Lioncat6/OSC-Chat-Tools/wiki/Spotify-Client-ID
+
+- ### Spotify link just sits there and does not open a web page in a browser
+   - https://github.com/Lioncat6/OSC-Chat-Tools/wiki/If-the-Spotify-link-does-not-open-the-web-page-automatically:
