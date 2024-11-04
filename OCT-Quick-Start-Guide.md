@@ -38,3 +38,24 @@
 3. The `Add Elements` panel is where you add various elements to display in your chatbox 
 4. The `Arrange Elements` panel is where you can rearrange and customize certain properties about each element
 5. This is where you can manually edit the layout
+
+## Adding an element
+* To add an element to your layout, select the `Add to Layout` button on your desired element
+![image](https://github.com/user-attachments/assets/d12685b1-eec9-4574-aa9c-4a26c44f40d0)
+
+* The element will appear on the right `Arrange Elements` panel
+![image](https://github.com/user-attachments/assets/65af7dad-2756-47ef-b8ee-4ba49391f88c)
+1. On the left, you can adjust the position of each element
+    * The leftmost button removes the element from your current layout
+    * The center button moves the current element upwards 
+    * The rightmost button moves the current element downwards
+2. This button toggles a vertical separator appearing on the right of the current element
+    * With this option toggled on:
+![image](https://github.com/user-attachments/assets/0f5cceff-8eaf-4291-bdce-941e37963499)
+    * With this option toggled off:
+![image](https://github.com/user-attachments/assets/92ab03a3-443e-4d01-a0de-c5d100db4526)
+3. This button toggles a new line being placed at the end of the current element
+    * With this option toggled on:
+![image](https://github.com/user-attachments/assets/1c1460f9-4e4f-42a2-8070-35b822c242a1)
+    * With this option toggled off:
+![image](https://github.com/user-attachments/assets/7c4d7cc3-2608-4f9f-ae78-a893c1fb760b)
