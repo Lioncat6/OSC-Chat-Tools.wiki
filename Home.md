@@ -8,3 +8,4 @@
  - [Connecting to Spotify](https://github.com/Lioncat6/OSC-Chat-Tools/wiki/Connecting-to-Spotify)
    - [Obtaining a Spotify client ID](https://github.com/Lioncat6/OSC-Chat-Tools/wiki/Spotify-Client-ID)
  - [Connecting to Pulsoid](https://github.com/Lioncat6/OSC-Chat-Tools/wiki/Connecting-to-Pulsoid)
+ - [Autostarting OCT with VRCX](https://github.com/Lioncat6/OSC-Chat-Tools/wiki/Autostarting-OCT-with-VRChat-using-VRCX)
