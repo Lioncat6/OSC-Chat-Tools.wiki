@@ -11,10 +11,10 @@
 
 ### Step Three
  - Fill out the form to match the following:
-   - Redirect URIs: `http://localhost:8000/callback`
+   - Redirect URIs: `https://lioncat6.github.io/redirect`
    - Which API/SDKs are you planning to use?: `Web API`
-![image](https://github.com/Lioncat6/OSC-Chat-Tools/assets/95449321/a5558e15-f7ab-495e-9820-fcb6cde02f22)
- - The app name and description may be required, in which case you can put anything you want there
+![image](https://github.com/user-attachments/assets/103cf04f-b297-4c96-b045-029b35c47b35) 
+   - The app name and description may be required, in which case you can put anything you want there
 
 ### Step Four
  - Select `Settings`
